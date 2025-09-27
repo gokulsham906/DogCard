@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DogCard/static/css/main.ec5d0b0c.css",
+    "main.js": "/DogCard/static/js/main.cbac7f45.js",
+    "index.html": "/DogCard/index.html",
+    "main.ec5d0b0c.css.map": "/DogCard/static/css/main.ec5d0b0c.css.map",
+    "main.cbac7f45.js.map": "/DogCard/static/js/main.cbac7f45.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec5d0b0c.css",
+    "static/js/main.cbac7f45.js"
+  ]
+}
